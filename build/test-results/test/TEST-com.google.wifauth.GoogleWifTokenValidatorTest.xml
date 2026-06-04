@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.google.wifauth.GoogleWifTokenValidatorTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-06-04T21:07:38" hostname="eurydice.lan" time="0.111">
+  <properties/>
+  <testcase name="testValidateToken_wrongSubject()" classname="com.google.wifauth.GoogleWifTokenValidatorTest" time="0.107"/>
+  <testcase name="testValidateToken_success()" classname="com.google.wifauth.GoogleWifTokenValidatorTest" time="0.001"/>
+  <testcase name="testValidateToken_verifierThrows()" classname="com.google.wifauth.GoogleWifTokenValidatorTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

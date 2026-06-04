@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.google.wifauth.WifAuthenticationInterceptorTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-06-04T21:07:39" hostname="eurydice.lan" time="0.014">
+  <properties/>
+  <testcase name="testInterceptor_securedControllerEndpoint_invalidHeader_blocked()" classname="com.google.wifauth.WifAuthenticationInterceptorTest" time="0.01"/>
+  <testcase name="testInterceptor_securedControllerEndpoint_validHeader_passes()" classname="com.google.wifauth.WifAuthenticationInterceptorTest" time="0.001"/>
+  <testcase name="testInterceptor_securedMethodEndpoint_missingHeader_blocked()" classname="com.google.wifauth.WifAuthenticationInterceptorTest" time="0.001"/>
+  <testcase name="testInterceptor_unsecuredEndpoint_passesWithoutHeader()" classname="com.google.wifauth.WifAuthenticationInterceptorTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

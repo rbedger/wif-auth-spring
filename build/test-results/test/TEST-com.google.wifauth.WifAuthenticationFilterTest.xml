@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.google.wifauth.WifAuthenticationFilterTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-06-04T21:07:39" hostname="eurydice.lan" time="0.077">
+  <properties/>
+  <testcase name="testFilter_invalidHeaderFormat()" classname="com.google.wifauth.WifAuthenticationFilterTest" time="0.071"/>
+  <testcase name="testFilter_missingAuthorizationHeader()" classname="com.google.wifauth.WifAuthenticationFilterTest" time="0.001"/>
+  <testcase name="testFilter_validationFailed()" classname="com.google.wifauth.WifAuthenticationFilterTest" time="0.001"/>
+  <testcase name="testFilter_validationSuccess()" classname="com.google.wifauth.WifAuthenticationFilterTest" time="0.002"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
